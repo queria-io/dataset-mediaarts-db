@@ -14,72 +14,156 @@ sources:
   - mediaarts-db
 columns:
   - name: series_id
-    title: シリーズID
-    description: シリーズの資料識別子（例 C253219）。manga_book.series_id と対応
+    title:
+      ja: シリーズID
+      en: Series ID
+    description:
+      ja: シリーズの資料識別子（例 C253219）。manga_book.series_id と対応
+      en: Item identifier of the series (e.g., C253219). Corresponds to manga_book.series_id
   - name: title
-    title: タイトル
+    title:
+      ja: タイトル
+      en: Title
   - name: title_kana
-    title: タイトルヨミ
-    description: ひらがな・カタカナ表記の読み
+    title:
+      ja: タイトルヨミ
+      en: Title reading
+    description:
+      ja: ひらがな・カタカナ表記の読み
+      en: Reading written in hiragana or katakana
   - name: alternate_title
-    title: 別タイトル
+    title:
+      ja: 別タイトル
+      en: Alternate title
   - name: series_name
-    title: シリーズ名
-    description: このシリーズが所属する上位シリーズの名称
+    title:
+      ja: シリーズ名
+      en: Series name
+    description:
+      ja: このシリーズが所属する上位シリーズの名称
+      en: Name of the parent series to which this series belongs
   - name: version
-    title: 版表示
-    description: 版・エディションの表示（例 "コミック版"）
+    title:
+      ja: 版表示
+      en: Edition statement
+    description:
+      ja: 版・エディションの表示（例 "コミック版"）
+      en: Version or edition statement (e.g., "コミック版" (comic edition))
   - name: creator_id
-    title: 著者ID
-    description: メディア芸術データベースの著者識別子（例 C61770）。複数の著者は " | " で連結する
+    title:
+      ja: 著者ID
+      en: Author ID
+    description:
+      ja: メディア芸術データベースの著者識別子（例 C61770）。複数の著者は " | " で連結する
+      en: Creator identifier in the Media Arts Database (e.g., C61770). Multiple creators are joined with " | "
   - name: creator_statement
-    title: 著者表示
-    description: 責任表示（例 "[著]尾玉なみえ"）
+    title:
+      ja: 著者表示
+      en: Author statement
+    description:
+      ja: 責任表示（例 "[著]尾玉なみえ"）
+      en: Statement of responsibility (e.g., "[著]尾玉なみえ")
   - name: contributor
-    title: その他の著者
+    title:
+      ja: その他の著者
+      en: Other contributors
   - name: original_work_creator
-    title: 原作者
+    title:
+      ja: 原作者
+      en: Original work creator
   - name: publisher_name
-    title: 発行者名
+    title:
+      ja: 発行者名
+      en: Issuer name
   - name: publisher_name_kana
-    title: 発行者名ヨミ
+    title:
+      ja: 発行者名ヨミ
+      en: Publisher name reading
   - name: publisher_code
-    title: 発行者コード
+    title:
+      ja: 発行者コード
+      en: Publisher code
   - name: brand
-    title: レーベル
-    description: 叢書・レーベル名（例 "シリウスKC"）
+    title:
+      ja: レーベル
+      en: Imprint
+    description:
+      ja: 叢書・レーベル名（例 "シリウスKC"）
+      en: Collection or label name (e.g., "シリウスKC")
   - name: brand_kana
-    title: レーベルヨミ
+    title:
+      ja: レーベルヨミ
+      en: Imprint reading
   - name: date_published
-    title: 出版日
-    description: 初刊の出版日。YYYY / YYYY-MM / YYYY-MM-DD が混在する文字列
+    title:
+      ja: 出版日
+      en: Publication date
+    description:
+      ja: 初刊の出版日。YYYY / YYYY-MM / YYYY-MM-DD が混在する文字列
+      en: Publication date of the first issue. String with a mix of YYYY, YYYY-MM, and YYYY-MM-DD formats
   - name: published_year
-    title: 出版年
-    description: 出版日から取り出した年
+    title:
+      ja: 出版年
+      en: Publication year
+    description:
+      ja: 出版日から取り出した年
+      en: Year extracted from the publication date
   - name: date_published_final
-    title: 最終巻発行日
-    description: 終刊したシリーズの最新巻の発行日。不明な桁は落としている
+    title:
+      ja: 最終巻発行日
+      en: Publication date of final volume
+    description:
+      ja: 終刊したシリーズの最新巻の発行日。不明な桁は落としている
+      en: Publication date of the latest volume of a completed series. Unknown digits are dropped
   - name: final_published_year
-    title: 最終巻発行年
+    title:
+      ja: 最終巻発行年
+      en: Publication year of final volume
   - name: volume_count
-    title: 全巻数
-    description: シリーズを構成する単行本の件数
+    title:
+      ja: 全巻数
+      en: Total number of volumes
+    description:
+      ja: シリーズを構成する単行本の件数
+      en: Number of book volumes that make up the series
   - name: ndc
-    title: NDC分類
+    title:
+      ja: NDC分類
+      en: NDC classification
   - name: content_rating
-    title: レーティング
-    description: 想定される年齢に基づく利用制限（例 "成年コミック"）
+    title:
+      ja: レーティング
+      en: Rating
+    description:
+      ja: 想定される年齢に基づく利用制限（例 "成年コミック"）
+      en: Usage restriction based on the intended age (e.g., "成年コミック" (adult comic))
   - name: additional_genre
-    title: サブジャンル
-    description: 種別の下位分類（例 "短編集"）
+    title:
+      ja: サブジャンル
+      en: Subgenre
+    description:
+      ja: 種別の下位分類（例 "短編集"）
+      en: Subcategory of the type (e.g., "短編集" (short story collection))
   - name: language
-    title: 言語
+    title:
+      ja: 言語
+      en: Language
   - name: publication_place
-    title: 発行地
+    title:
+      ja: 発行地
+      en: Place of publication
   - name: description
-    title: 概要
+    title:
+      ja: 概要
+      en: Summary
   - name: note
-    title: 備考
+    title:
+      ja: 備考
+      en: Remarks
   - name: source_url
-    title: 詳細ページURL
-    description: メディア芸術データベースの資料詳細ページ
+    title:
+      ja: 詳細ページURL
+      en: Detail page URL
+    description:
+      ja: メディア芸術データベースの資料詳細ページ
+      en: Item detail page in the Media Arts Database

@@ -14,72 +14,154 @@ sources:
   - mediaarts-db
 columns:
   - name: book_id
-    title: 単行本ID
-    description: メディア芸術データベースの資料識別子（例 M189456）。主キー
+    title:
+      ja: 単行本ID
+      en: Book ID
+    description:
+      ja: メディア芸術データベースの資料識別子（例 M189456）。主キー
+      en: Item identifier in the Media Arts Database (e.g., M189456). Primary key
   - name: title
-    title: タイトル
+    title:
+      ja: タイトル
+      en: Title
   - name: title_kana
-    title: タイトルヨミ
-    description: ひらがな・カタカナ表記の読み
+    title:
+      ja: タイトルヨミ
+      en: Title reading
+    description:
+      ja: ひらがな・カタカナ表記の読み
+      en: Reading written in hiragana or katakana
   - name: alternate_title
-    title: 別タイトル
+    title:
+      ja: 別タイトル
+      en: Alternate title
   - name: volume
-    title: 巻表示
-    description: 表示上の巻数・巻次（例 "8"）
+    title:
+      ja: 巻表示
+      en: Volume designation
+    description:
+      ja: 表示上の巻数・巻次（例 "8"）
+      en: Volume number or volume designation as displayed (e.g., "8")
   - name: volume_sort
-    title: 巻の並び順
-    description: シリーズ内の並び替え用数値
+    title:
+      ja: 巻の並び順
+      en: Volume sort order
+    description:
+      ja: シリーズ内の並び替え用数値
+      en: Numeric value for sorting within the series
   - name: series_id
-    title: シリーズID
-    description: 所属するマンガ単行本シリーズ（cm104）の識別子（例 C268475）
+    title:
+      ja: シリーズID
+      en: Series ID
+    description:
+      ja: 所属するマンガ単行本シリーズ（cm104）の識別子（例 C268475）
+      en: Identifier of the manga book series (cm104) to which the book belongs (e.g., C268475)
   - name: series_name
-    title: シリーズ名
+    title:
+      ja: シリーズ名
+      en: Series name
   - name: creator_id
-    title: 著者ID
-    description: メディア芸術データベースの著者識別子（例 C57152）。複数の著者は " | " で連結する
+    title:
+      ja: 著者ID
+      en: Author ID
+    description:
+      ja: メディア芸術データベースの著者識別子（例 C57152）。複数の著者は " | " で連結する
+      en: Creator identifier in the Media Arts Database (e.g., C57152). Multiple creators are joined with " | "
   - name: creator_statement
-    title: 著者表示
-    description: 責任表示（例 "[著]桂正和"）
+    title:
+      ja: 著者表示
+      en: Author statement
+    description:
+      ja: 責任表示（例 "[著]桂正和"）
+      en: Statement of responsibility (e.g., "[著]桂正和")
   - name: publisher_name
-    title: 出版者
+    title:
+      ja: 出版者
+      en: Publisher
   - name: publisher_name_kana
-    title: 出版者ヨミ
+    title:
+      ja: 出版者ヨミ
+      en: Publisher reading
   - name: publisher_code
-    title: 出版者コード
+    title:
+      ja: 出版者コード
+      en: Publisher code
   - name: brand
-    title: レーベル
-    description: 叢書・レーベル名（例 "Young jump comics"）
+    title:
+      ja: レーベル
+      en: Imprint
+    description:
+      ja: 叢書・レーベル名（例 "Young jump comics"）
+      en: Collection or label name (e.g., "Young jump comics")
   - name: brand_kana
-    title: レーベルヨミ
+    title:
+      ja: レーベルヨミ
+      en: Imprint reading
   - name: date_published
-    title: 出版年月
-    description: YYYY / YYYY-MM / YYYY-MM-DD が混在する文字列
+    title:
+      ja: 出版年月
+      en: Publication year and month
+    description:
+      ja: YYYY / YYYY-MM / YYYY-MM-DD が混在する文字列
+      en: String with a mix of YYYY, YYYY-MM, and YYYY-MM-DD formats
   - name: published_year
-    title: 出版年
+    title:
+      ja: 出版年
+      en: Publication year
   - name: publication_place
-    title: 出版地
+    title:
+      ja: 出版地
+      en: Place of publication
   - name: language
-    title: 言語
+    title:
+      ja: 言語
+      en: Language
   - name: isbn
     title: ISBN
   - name: jpno
-    title: 全国書誌番号
-    description: 国立国会図書館の全国書誌番号（JP番号）
+    title:
+      ja: 全国書誌番号
+      en: National Bibliography Number
+    description:
+      ja: 国立国会図書館の全国書誌番号（JP番号）
+      en: Japanese National Bibliography number (JP number) of the National Diet Library
   - name: ndc
-    title: NDC分類
-    description: 日本十進分類法の分類記号
+    title:
+      ja: NDC分類
+      en: NDC classification
+    description:
+      ja: 日本十進分類法の分類記号
+      en: Classification number of the Nippon Decimal Classification
   - name: product_id
-    title: 商品コード
+    title:
+      ja: 商品コード
+      en: Product code
   - name: pages
-    title: ページ数
-    description: 表示形式のまま保持（例 "234p"）
+    title:
+      ja: ページ数
+      en: Number of pages
+    description:
+      ja: 表示形式のまま保持（例 "234p"）
+      en: Value kept in its display format (e.g., "234p")
   - name: book_size
-    title: 判型
-    description: 大きさ（例 "19cm"）
+    title:
+      ja: 判型
+      en: Book format
+    description:
+      ja: 大きさ（例 "19cm"）
+      en: Size (e.g., "19cm")
   - name: price
-    title: 価格
+    title:
+      ja: 価格
+      en: Price
   - name: note
-    title: 注記
+    title:
+      ja: 注記
+      en: Note
   - name: source_url
-    title: 詳細ページURL
-    description: メディア芸術データベースの資料詳細ページ
+    title:
+      ja: 詳細ページURL
+      en: Detail page URL
+    description:
+      ja: メディア芸術データベースの資料詳細ページ
+      en: Item detail page in the Media Arts Database

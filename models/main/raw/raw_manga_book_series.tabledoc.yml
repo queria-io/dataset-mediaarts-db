@@ -5,52 +5,102 @@ description: |-
 hidden: true
 columns:
   - name: series_id
-    title: シリーズID
+    title:
+      ja: シリーズID
+      en: Series ID
   - name: title
-    title: タイトル
+    title:
+      ja: タイトル
+      en: Title
   - name: title_kana
-    title: タイトルヨミ
+    title:
+      ja: タイトルヨミ
+      en: Title reading
   - name: alternate_title
-    title: 別タイトル
+    title:
+      ja: 別タイトル
+      en: Alternate title
   - name: series_name
-    title: シリーズ名
+    title:
+      ja: シリーズ名
+      en: Series name
   - name: version
-    title: 版表示
+    title:
+      ja: 版表示
+      en: Edition statement
   - name: creator_id
-    title: 著者ID
+    title:
+      ja: 著者ID
+      en: Author ID
   - name: creator_statement
-    title: 著者表示
+    title:
+      ja: 著者表示
+      en: Author statement
   - name: contributor
-    title: その他の著者
+    title:
+      ja: その他の著者
+      en: Other contributors
   - name: original_work_creator
-    title: 原作者
+    title:
+      ja: 原作者
+      en: Original work creator
   - name: publisher_name
-    title: 発行者名
+    title:
+      ja: 発行者名
+      en: Issuer name
   - name: publisher_name_kana
-    title: 発行者名ヨミ
+    title:
+      ja: 発行者名ヨミ
+      en: Publisher name reading
   - name: publisher_code
-    title: 発行者コード
+    title:
+      ja: 発行者コード
+      en: Publisher code
   - name: brand
-    title: レーベル
+    title:
+      ja: レーベル
+      en: Imprint
   - name: brand_kana
-    title: レーベルヨミ
+    title:
+      ja: レーベルヨミ
+      en: Imprint reading
   - name: date_published
-    title: 出版日
+    title:
+      ja: 出版日
+      en: Publication date
   - name: date_published_final
-    title: 最終巻発行日
+    title:
+      ja: 最終巻発行日
+      en: Publication date of final volume
   - name: volume_count
-    title: 全巻数
+    title:
+      ja: 全巻数
+      en: Total number of volumes
   - name: ndc
-    title: NDC分類
+    title:
+      ja: NDC分類
+      en: NDC classification
   - name: content_rating
-    title: レーティング
+    title:
+      ja: レーティング
+      en: Rating
   - name: additional_genre
-    title: サブジャンル
+    title:
+      ja: サブジャンル
+      en: Subgenre
   - name: language
-    title: 言語
+    title:
+      ja: 言語
+      en: Language
   - name: publication_place
-    title: 発行地
+    title:
+      ja: 発行地
+      en: Place of publication
   - name: description
-    title: 概要
+    title:
+      ja: 概要
+      en: Summary
   - name: note
-    title: 備考
+    title:
+      ja: 備考
+      en: Remarks
