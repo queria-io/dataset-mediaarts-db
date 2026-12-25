@@ -5,54 +5,104 @@ description: |-
 hidden: true
 columns:
   - name: book_id
-    title: 単行本ID
+    title:
+      ja: 単行本ID
+      en: Book ID
   - name: title
-    title: タイトル
+    title:
+      ja: タイトル
+      en: Title
   - name: title_kana
-    title: タイトルヨミ
+    title:
+      ja: タイトルヨミ
+      en: Title reading
   - name: alternate_title
-    title: 別タイトル
+    title:
+      ja: 別タイトル
+      en: Alternate title
   - name: volume
-    title: 巻表示
+    title:
+      ja: 巻表示
+      en: Volume designation
   - name: volume_sort
-    title: 巻の並び順
+    title:
+      ja: 巻の並び順
+      en: Volume sort order
   - name: series_id
-    title: シリーズID
+    title:
+      ja: シリーズID
+      en: Series ID
   - name: series_name
-    title: シリーズ名
+    title:
+      ja: シリーズ名
+      en: Series name
   - name: creator_id
-    title: 著者ID
+    title:
+      ja: 著者ID
+      en: Author ID
   - name: creator_statement
-    title: 著者表示
+    title:
+      ja: 著者表示
+      en: Author statement
   - name: publisher_name
-    title: 出版者
+    title:
+      ja: 出版者
+      en: Publisher
   - name: publisher_name_kana
-    title: 出版者ヨミ
+    title:
+      ja: 出版者ヨミ
+      en: Publisher reading
   - name: publisher_code
-    title: 出版者コード
+    title:
+      ja: 出版者コード
+      en: Publisher code
   - name: brand
-    title: レーベル
+    title:
+      ja: レーベル
+      en: Imprint
   - name: brand_kana
-    title: レーベルヨミ
+    title:
+      ja: レーベルヨミ
+      en: Imprint reading
   - name: date_published
-    title: 出版年月
+    title:
+      ja: 出版年月
+      en: Publication year and month
   - name: publication_place
-    title: 出版地
+    title:
+      ja: 出版地
+      en: Place of publication
   - name: language
-    title: 言語
+    title:
+      ja: 言語
+      en: Language
   - name: isbn
     title: ISBN
   - name: jpno
-    title: 全国書誌番号
+    title:
+      ja: 全国書誌番号
+      en: National Bibliography Number
   - name: ndc
-    title: NDC分類
+    title:
+      ja: NDC分類
+      en: NDC classification
   - name: product_id
-    title: 商品コード
+    title:
+      ja: 商品コード
+      en: Product code
   - name: pages
-    title: ページ数
+    title:
+      ja: ページ数
+      en: Number of pages
   - name: book_size
-    title: 判型
+    title:
+      ja: 判型
+      en: Book format
   - name: price
-    title: 価格
+    title:
+      ja: 価格
+      en: Price
   - name: note
-    title: 注記
+    title:
+      ja: 注記
+      en: Note

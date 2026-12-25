@@ -5,60 +5,118 @@ description: |-
 hidden: true
 columns:
   - name: issue_id
-    title: 各号ID
+    title:
+      ja: 各号ID
+      en: Issue ID
   - name: magazine_id
-    title: マンガ雑誌ID
+    title:
+      ja: マンガ雑誌ID
+      en: Manga magazine ID
   - name: magazine_name
-    title: 雑誌名
+    title:
+      ja: 雑誌名
+      en: Magazine name
   - name: magazine_name_kana
-    title: 雑誌名ヨミ
+    title:
+      ja: 雑誌名ヨミ
+      en: Magazine name reading
   - name: issue_label
-    title: 各号の表示名
+    title:
+      ja: 各号の表示名
+      en: Issue display name
   - name: alternate_title
-    title: 別タイトル
+    title:
+      ja: 別タイトル
+      en: Alternate title
   - name: volume_number
-    title: 巻
+    title:
+      ja: 巻
+      en: Volume
   - name: issue_number
-    title: 号
+    title:
+      ja: 号
+      en: Item (go)
   - name: issue_number_displayed
-    title: 表示号数
+    title:
+      ja: 表示号数
+      en: Displayed issue number
   - name: sub_issue_number
-    title: 補助号数
+    title:
+      ja: 補助号数
+      en: Supplementary issue number
   - name: total_volume_number
-    title: 通巻
+    title:
+      ja: 通巻
+      en: Cumulative issue number
   - name: combined_issue
-    title: 合併
+    title:
+      ja: 合併
+      en: Combined issue
   - name: issue_number_displayed_combined
-    title: 表示合併号数
+    title:
+      ja: 表示合併号数
+      en: Displayed combined issue number
   - name: year_displayed
-    title: 表示年
+    title:
+      ja: 表示年
+      en: Displayed year
   - name: month_displayed
-    title: 表示月
+    title:
+      ja: 表示月
+      en: Displayed month
   - name: day_displayed
-    title: 表示日
+    title:
+      ja: 表示日
+      en: Displayed day
   - name: date_published
-    title: 出版日
+    title:
+      ja: 出版日
+      en: Publication date
   - name: date_released
-    title: 発売年月日
+    title:
+      ja: 発売年月日
+      en: Release date
   - name: publisher_name
-    title: 発行者名
+    title:
+      ja: 発行者名
+      en: Issuer name
   - name: publisher_name_kana
-    title: 発行者名ヨミ
+    title:
+      ja: 発行者名ヨミ
+      en: Publisher name reading
   - name: publisher_code
-    title: 発行者コード
+    title:
+      ja: 発行者コード
+      en: Publisher code
   - name: publisher_person
-    title: 発行人
+    title:
+      ja: 発行人
+      en: Publisher (person)
   - name: editor
-    title: 編集人
+    title:
+      ja: 編集人
+      en: Editor
   - name: pages
-    title: ページ数
+    title:
+      ja: ページ数
+      en: Number of pages
   - name: book_size
-    title: 大きさ
+    title:
+      ja: 大きさ
+      en: Size
   - name: price
-    title: 価格
+    title:
+      ja: 価格
+      en: Price
   - name: ndc
-    title: NDC分類
+    title:
+      ja: NDC分類
+      en: NDC classification
   - name: content_rating
-    title: レーティング
+    title:
+      ja: レーティング
+      en: Rating
   - name: note
-    title: 備考
+    title:
+      ja: 備考
+      en: Remarks
