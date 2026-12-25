@@ -1,5 +1,7 @@
 $schema: https://tabledoc.queria.io/schemas/table/v1.json
-title: マンガ雑誌各号（書誌）
+title:
+  ja: マンガ雑誌各号（書誌）
+  en: Manga magazine issues (bibliographic records)
 description: 日本国内で刊行されたマンガ雑誌の各号の書誌情報です。1 行が 1 号で、雑誌名・巻号・通巻・発行日・発行者・編集人・ページ数・価格を持ちます。
 topics:
   - マンガ
