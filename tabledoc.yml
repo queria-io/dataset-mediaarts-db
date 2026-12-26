@@ -1,6 +1,8 @@
 $schema: https://tabledoc.queria.io/schemas/dataset/v1.json
 name: mediaarts_db
-title: メディア芸術データベース
+title:
+  ja: メディア芸術データベース
+  en: Media Arts Database
 description: |-
   メディア芸術データベース（MADB）の、マンガ単行本・マンガ単行本シリーズ・マンガ雑誌各号の書誌情報（タイトル・巻号・著者・出版者・レーベル・ISBN・発行年月など）です。
 
@@ -45,4 +47,6 @@ spatial_coverage:
 update_frequency: yearly
 schemas:
   - name: main
-    title: メイン
+    title:
+      ja: メイン
+      en: Main
