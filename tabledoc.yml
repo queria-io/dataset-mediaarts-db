@@ -9,12 +9,20 @@ description: |-
   出典：「メディア芸術データベースデータセット」（独立行政法人国立美術館 国立アートリサーチセンター）を加工して作成。
 image: cover.png
 topics:
-  - マンガ
-  - 書誌
-  - 出版
-  - 雑誌
-  - ISBN
-  - メディア芸術
+  ja:
+    - マンガ
+    - 書誌
+    - 出版
+    - 雑誌
+    - ISBN
+    - メディア芸術
+  en:
+    - manga
+    - bibliography
+    - publishing
+    - magazines
+    - ISBN
+    - media arts
 synonyms:
   - マンガ
   - 単行本
