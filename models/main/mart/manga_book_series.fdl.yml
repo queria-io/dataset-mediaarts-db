@@ -1,4 +1,5 @@
-$schema: https://tabledoc.queria.io/schemas/table/v1.json
+$schema: https://fdl.queria.io/schemas/table/v1.json
+table: main.manga_book_series
 title:
   ja: マンガ単行本シリーズ（書誌）
   en: Manga volume series (bibliographic records)
